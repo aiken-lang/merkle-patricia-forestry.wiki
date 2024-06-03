@@ -50,7 +50,7 @@ Patricia tries, however, do not encode every bits of keys along the path. Instea
   a       b        c
 ```
 
-This approach guarantees that inserting a new item in the trie always lead to the creation of exactly one new node. Our construction uses tries of radix 16 (corresponding to possible bits value of hexadecimal digits). And, we distinguish two types of nodes:
+This approach guarantees that inserting a new item in the trie always lead to the creation of at most two nodes -- only one most of the time. Our construction uses tries of radix 16 (corresponding to possible bits value of hexadecimal digits). And, we distinguish two types of nodes:
 
 - _Branch_ nodes with at least 2 and up to 16 branches each corresponding to a nibble.
 - _Leaf_ nodes with exactly one branch. They hold the (serialisable) values and the remaining part of the key which we typically refer to as _suffix_.
